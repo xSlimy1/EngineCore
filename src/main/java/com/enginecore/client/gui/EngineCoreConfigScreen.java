@@ -1,7 +1,7 @@
 package com.enginecore.client.gui;
 
 import com.enginecore.config.EngineCoreConfig;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.AbstractSliderButton;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.components.CycleButton;
@@ -128,13 +128,13 @@ public class EngineCoreConfigScreen extends Screen {
     }
 
     @Override
-    public void render(GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTick) {
-        super.render(guiGraphics, mouseX, mouseY, partialTick);
+    public void extractRenderState(GuiGraphicsExtractor guiGraphicsExtractor, int mouseX, int mouseY, float partialTick) {
+        super.extractRenderState(guiGraphicsExtractor, mouseX, mouseY, partialTick);
 
-        guiGraphics.drawCenteredString(this.font, this.title, this.width / 2, 16, 0xFFFFFFFF);
+        guiGraphicsExtractor.centeredText(this.font, this.title, this.width / 2, 16, 0xFFFFFFFF);
 
         int textY = 38 + (24 * 3) + 12;
-        guiGraphics.drawString(this.font, Component.literal("Presets:"), this.width / 2 + 6, textY, 0xFFCCCCCC, true);
+        guiGraphicsExtractor.text(this.font, Component.literal("Presets:"), this.width / 2 + 6, textY, 0xFFCCCCCC, true);
     }
 
     @Override

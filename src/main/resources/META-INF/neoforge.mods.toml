@@ -15,7 +15,7 @@ credits="Created and developed by Da-Slimy"
 displayURL="https://patreon.com/Da_Slimy"
 
 description='''
-EngineCore [v1.0.0 - MC 1.21.11] - High-performance modular server & client engine optimizer for Minecraft NeoForge 1.21.11:
+EngineCore [v1.0.0 - MC 26.1] - High-performance modular server & client engine optimizer for Minecraft NeoForge 26.1:
 
 • Dynamic Mob AI Throttling: Intelligently throttles idle and distant entity ticking without affecting named mobs, ridden vehicles, or combat aggro.
 • Entity Blacklist / Whitelist: Built-in registry whitelist/blacklist to keep specific boss or modded mobs at full tick rates.
